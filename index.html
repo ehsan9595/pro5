@@ -1,0 +1,60 @@
+
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>مدیریت بار گاری‌بار</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+
+        <h1>پنل مدیریت بار گاری‌بار</h1>
+
+        <section>
+            <h2>دریافت بارها</h2>
+
+            <button id="getBtn">دریافت لیست بارها</button>
+
+            <div id="loadList"></div>
+        </section>
+
+        <section>
+            <h2>ثبت و ویرایش بار</h2>
+
+            <input id="goods" placeholder="نام کالا">
+
+            <input id="route" placeholder="مسیر حمل">
+
+            <button id="postBtn">ثبت بار جدید</button>
+        </section>
+
+        <section>
+            <h2>مدیریت بار موجود</h2>
+
+            <input type="number" id="loadId" placeholder="شناسه بار">
+
+            <select id="status">
+                <option>در انتظار راننده</option>
+                <option>در حال حمل</option>
+                <option>تحویل داده شده</option>
+            </select>
+
+            <button id="patchBtn">تغییر وضعیت بار</button>
+
+            <button id="putBtn">ویرایش کامل بار</button>
+
+            <button id="deleteBtn">حذف بار</button>
+
+        </section>
+
+        <p id="message"></p>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
